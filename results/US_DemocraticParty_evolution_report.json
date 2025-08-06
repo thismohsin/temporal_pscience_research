@@ -1,0 +1,255 @@
+{
+  "party": "US_DemocraticParty",
+  "time_period": "2016-2020",
+  "overall_evolution": {
+    "total_sentiment_shift": {
+      "positive": -0.012930183457360007,
+      "negative": 0.012930183457359992,
+      "neutral": -0.060697147341958954
+    },
+    "most_changed_policy": "healthcare",
+    "least_changed_policy": "immigration",
+    "overall_direction": "conservative"
+  },
+  "policy_specific_analysis": {
+    "economic": {
+      "sentiment_shift": {
+        "positive_change": -0.033018238393374755,
+        "negative_change": 0.03301823839337459,
+        "neutral_change": -0.00660868855585639
+      },
+      "frequency_change": {
+        "occurrence_change": -7,
+        "frequency_change": -0.0006952741134621633
+      },
+      "stance_changes": {
+        "pro_government": {
+          "segment_change": 2,
+          "segment_ratio_2015": 0.14705882352941177,
+          "segment_ratio_2020": 0.25925925925925924
+        },
+        "pro_market": {
+          "segment_change": -1,
+          "segment_ratio_2015": 0.5588235294117647,
+          "segment_ratio_2020": 0.6666666666666666
+        },
+        "mixed": {
+          "segment_change": -8,
+          "segment_ratio_2015": 0.29411764705882354,
+          "segment_ratio_2020": 0.07407407407407407
+        }
+      },
+      "policy_area": "economic"
+    },
+    "healthcare": {
+      "sentiment_shift": {
+        "positive_change": 0.0009683538819569293,
+        "negative_change": -0.0009683538819569293,
+        "neutral_change": -0.0005761041790454113
+      },
+      "frequency_change": {
+        "occurrence_change": 46,
+        "frequency_change": 0.0009242107677459407
+      },
+      "stance_changes": {
+        "pro_universal": {
+          "segment_change": 3,
+          "segment_ratio_2015": 0.0,
+          "segment_ratio_2020": 0.058823529411764705
+        },
+        "pro_private": {
+          "segment_change": 3,
+          "segment_ratio_2015": 0.8,
+          "segment_ratio_2020": 0.37254901960784315
+        },
+        "hybrid": {
+          "segment_change": 25,
+          "segment_ratio_2015": 0.2,
+          "segment_ratio_2020": 0.5686274509803921
+        }
+      },
+      "policy_area": "healthcare"
+    },
+    "immigration": {
+      "sentiment_shift": {
+        "positive_change": -0.05343452380952385,
+        "negative_change": 0.05343452380952379,
+        "neutral_change": -0.015345238095238134
+      },
+      "frequency_change": {
+        "occurrence_change": 7,
+        "frequency_change": -2.2926641508573954e-06
+      },
+      "stance_changes": {
+        "pro_expansive": {
+          "segment_change": 3,
+          "segment_ratio_2015": 0.14285714285714285,
+          "segment_ratio_2020": 0.2
+        },
+        "pro_restrictive": {
+          "segment_change": 11,
+          "segment_ratio_2015": 0.6428571428571429,
+          "segment_ratio_2020": 0.8
+        },
+        "comprehensive": {
+          "segment_change": -3,
+          "segment_ratio_2015": 0.21428571428571427,
+          "segment_ratio_2020": 0.0
+        }
+      },
+      "policy_area": "immigration"
+    },
+    "climate": {
+      "sentiment_shift": {
+        "positive_change": -0.03851440306181686,
+        "negative_change": 0.038514403061816915,
+        "neutral_change": 0.05610974965860027
+      },
+      "frequency_change": {
+        "occurrence_change": 2,
+        "frequency_change": -8.758586113165486e-05
+      },
+      "stance_changes": {
+        "pro_aggressive": {
+          "segment_change": 6,
+          "segment_ratio_2015": 0.3888888888888889,
+          "segment_ratio_2020": 0.4482758620689655
+        },
+        "pro_traditional": {
+          "segment_change": -1,
+          "segment_ratio_2015": 0.16666666666666666,
+          "segment_ratio_2020": 0.06896551724137931
+        },
+        "moderate_transition": {
+          "segment_change": 6,
+          "segment_ratio_2015": 0.4444444444444444,
+          "segment_ratio_2020": 0.4827586206896552
+        }
+      },
+      "policy_area": "climate"
+    },
+    "defense": {
+      "sentiment_shift": {
+        "positive_change": -0.03142973098330237,
+        "negative_change": 0.03142973098330237,
+        "neutral_change": -0.06925182951968667
+      },
+      "frequency_change": {
+        "occurrence_change": 6,
+        "frequency_change": 4.395650584490226e-06
+      },
+      "stance_changes": {
+        "pro_diplomatic": {
+          "segment_change": 0,
+          "segment_ratio_2015": 0.07142857142857142,
+          "segment_ratio_2020": 0.045454545454545456
+        },
+        "pro_military": {
+          "segment_change": 8,
+          "segment_ratio_2015": 0.9285714285714286,
+          "segment_ratio_2020": 0.9545454545454546
+        },
+        "smart_defense": {
+          "segment_change": 0,
+          "segment_ratio_2015": 0.0,
+          "segment_ratio_2020": 0.0
+        }
+      },
+      "policy_area": "defense"
+    },
+    "social": {
+      "sentiment_shift": {
+        "positive_change": 0.0041547220895046255,
+        "negative_change": -0.004154722089504681,
+        "neutral_change": -0.05875968837925383
+      },
+      "frequency_change": {
+        "occurrence_change": 15,
+        "frequency_change": 0.0002707214372745843
+      },
+      "stance_changes": {
+        "pro_progressive": {
+          "segment_change": -2,
+          "segment_ratio_2015": 0.38461538461538464,
+          "segment_ratio_2020": 0.13043478260869565
+        },
+        "pro_traditional": {
+          "segment_change": 0,
+          "segment_ratio_2015": 0.3076923076923077,
+          "segment_ratio_2020": 0.17391304347826086
+        },
+        "pluralistic": {
+          "segment_change": 12,
+          "segment_ratio_2015": 0.3076923076923077,
+          "segment_ratio_2020": 0.6956521739130435
+        }
+      },
+      "policy_area": "social"
+    },
+    "education": {
+      "sentiment_shift": {
+        "positive_change": 0.06076253607503623,
+        "negative_change": -0.06076253607503612,
+        "neutral_change": -0.3304482323232325
+      },
+      "frequency_change": {
+        "occurrence_change": 0,
+        "frequency_change": -0.0001038929243253435
+      },
+      "stance_changes": {
+        "pro_public": {
+          "segment_change": 4,
+          "segment_ratio_2015": 0.2857142857142857,
+          "segment_ratio_2020": 0.5
+        },
+        "pro_choice": {
+          "segment_change": 0,
+          "segment_ratio_2015": 0.7142857142857143,
+          "segment_ratio_2020": 0.4166666666666667
+        },
+        "innovation": {
+          "segment_change": 1,
+          "segment_ratio_2015": 0.0,
+          "segment_ratio_2020": 0.08333333333333333
+        }
+      },
+      "policy_area": "education"
+    }
+  },
+  "key_insights": {
+    "sentiment_evolution": {
+      "avg_positive_shift": -0.012930183457360007,
+      "avg_negative_shift": 0.012930183457359992,
+      "most_positive_policy": "education",
+      "most_negative_policy": "immigration"
+    },
+    "policy_attention_shifts": {
+      "increased_attention": [
+        "healthcare",
+        "defense",
+        "social"
+      ],
+      "decreased_attention": [
+        "economic",
+        "immigration",
+        "climate",
+        "education"
+      ],
+      "most_attention_gain": "healthcare",
+      "most_attention_loss": "economic"
+    },
+    "stance_consistency": {
+      "most_consistent": "healthcare",
+      "least_consistent": "economic",
+      "consistency_scores": {
+        "economic": 0.9999999999999999,
+        "healthcare": 1.0,
+        "immigration": 1.0,
+        "climate": 1.0,
+        "defense": 1.0,
+        "social": 1.0,
+        "education": 1.0
+      }
+    }
+  }
+}

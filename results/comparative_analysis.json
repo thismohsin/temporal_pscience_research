@@ -1,0 +1,27 @@
+{
+  "sentiment_comparison": {
+    "US_DemocraticParty": {
+      "positive_shift": -0.012930183457360007,
+      "negative_shift": 0.012930183457359992,
+      "overall_direction": "conservative"
+    },
+    "US_RepublicanParty": {
+      "positive_shift": 0.0,
+      "negative_shift": 0.0,
+      "overall_direction": "conservative"
+    },
+    "DE_CDUParty": {
+      "positive_shift": -0.0044168391994479006,
+      "negative_shift": 0.0044168391994479006,
+      "overall_direction": "conservative"
+    },
+    "DE_SDPParty": {
+      "positive_shift": 0.0,
+      "negative_shift": 0.0,
+      "overall_direction": "conservative"
+    }
+  },
+  "most_progressive_party": "US_RepublicanParty",
+  "least_progressive_party": "US_DemocraticParty",
+  "analysis_timestamp": "2025-08-06T15:10:58.108440"
+}
